@@ -20,19 +20,3 @@ Report:
 - whether the blocked bot is a verified search engine or AI crawler
 
 Keep to what the logs show. Do not say a firewall rule is the cause unless the data shows it; suggest where the user can check instead.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
