@@ -1,0 +1,54 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "salience-logs",
+  "displayName": "Salience Logs",
+  "version": "0.1.0",
+  "description": "See which bots, AI crawlers and search engines visit your site, what they fetch and where they are refused, using your Salience server log data.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which AI crawlers visited my site this week?",
+    "Are any search engine bots being blocked or challenged?",
+    "Summarise crawler activity for the last 7 days"
+  ],
+  "author": {
+    "name": "Salience Technologies Ltd",
+    "url": "https://salience.com"
+  },
+  "homepage": "https://salience.com/llms/mcp.md",
+  "license": "MIT",
+  "keywords": [
+    "salience",
+    "seo",
+    "ai crawlers",
+    "bots",
+    "log analysis",
+    "server logs"
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
