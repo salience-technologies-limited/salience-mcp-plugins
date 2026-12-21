@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "salience": {
+      "type": "http",
+      "url": "https://mcp-logs.salience.com/mcp"
+    }
+  }
+}

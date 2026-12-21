@@ -1,0 +1,10 @@
+{
+  "name": "salience-logs",
+  "version": "0.1.0",
+  "description": "See which bots, AI crawlers and search engines visit your site, from your server logs.",
+  "mcpServers": {
+    "salience-logs": {
+      "httpUrl": "https://mcp-logs.salience.com/mcp"
+    }
+  }
+}
