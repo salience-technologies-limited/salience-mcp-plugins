@@ -1,6 +1,7 @@
 {
   "name": "salience-logs",
   "displayName": "Salience Logs",
+  "icon": ".claude-plugin/icon.png",
   "version": "0.1.0",
   "description": "Ask Claude which bots, AI crawlers and search engines visit your site, what they fetch and where they are refused, using your Salience server log data.",
   "author": {
@@ -22,3 +23,28 @@
   "privacyPolicyUrl": "https://salience.com/privacy/",
   "termsOfServiceUrl": "https://salience.com/terms/"
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
