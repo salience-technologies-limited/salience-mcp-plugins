@@ -9,7 +9,7 @@
   "homepage": "https://salience.com/",
   "repository": "https://github.com/salience-technologies-limited/salience-mcp-plugins",
   "license": "MIT",
-  "logo": "assets/logo.png",
+    "logo": ".claude-plugin/icon.png",
   "keywords": [
     "salience",
     "seo",
