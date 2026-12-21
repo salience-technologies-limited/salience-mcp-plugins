@@ -1,0 +1,46 @@
+{
+  "name": "salience-logs",
+  "displayName": "Salience Logs",
+  "version": "0.1.0",
+  "description": "See which bots, AI crawlers and search engines visit your site, what they fetch and where they are refused, from your server logs.",
+  "author": {
+    "name": "Salience Technologies Ltd"
+  },
+  "homepage": "https://salience.com/llms/mcp.md",
+  "repository": "https://github.com/salience-technologies-limited/salience-mcp-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "salience",
+    "seo",
+    "ai crawlers",
+    "bots",
+    "log analysis",
+    "server logs",
+    "ai visibility"
+  ],
+  "mcpServers": "./mcp.json"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
