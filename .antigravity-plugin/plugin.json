@@ -4,7 +4,7 @@
   "displayName": "Salience Logs",
   "version": "0.1.0",
   "description": "See which bots, AI crawlers and search engines visit your site, what they fetch and where they are refused, using your Salience server log data.",
-  "logo": "assets/logo.png",
+    "logo": ".claude-plugin/icon.png",
   "suggestedPrompts": [
     "Which AI crawlers visited my site this week?",
     "Are any search engine bots being blocked or challenged?",
