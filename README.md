@@ -59,6 +59,50 @@ Manifest: [`.antigravity-plugin/plugin.json`](.antigravity-plugin/plugin.json), 
 
 When the plugin connects to Salience, sign in to Salience in the browser and approve access.
 
+## Tools and permissions
+
+The plugin connects to the hosted Salience MCP server at `https://mcp-logs.salience.com/mcp`. It runs no code of its own. The server's tools do not change your website, hosting or CDN settings.
+
+When you sign in to Salience, you choose what the plugin may do. Access is read only by default. The tools that change something in your account only work if you tick "Allow changes" (read and write) on the Salience approval page, and you can disconnect the plugin at any time by revoking its key under Organisation, then API Access, in the Salience app.
+
+### Read-only tools
+
+75 of the server's 93 tools only read data from your Salience account and change nothing. They cover:
+
+- your websites, setup status and billing status
+- traffic, requests, paths, status codes, IP addresses, referrers, devices and countries
+- search engine and AI crawler activity, bot access (served, challenged or blocked), robots.txt and sitemaps
+- crawl results, URL details, segments, Search Console and Google Analytics figures where those sources are connected
+- recommendations, insights, site health, site checks, fired alerts, alert settings and site events
+- your saved exports and the definitions of Salience metrics
+
+### Tools that change something in your Salience account
+
+These 18 tools create, update or delete things in your Salience account. They need read and write access, except `create_export` and `create_seo_report`, which start background jobs and also work with read-only access:
+
+| Tool | What it does |
+|---|---|
+| `create_export` | Creates a background export job that prepares a CSV download of your log data in Salience. |
+| `create_seo_report` | Creates a Technical SEO Report for a website, saved to the site's downloads in Salience. |
+| `acknowledge_alert` | Updates an alert to mark it as seen. |
+| `add_site_event` | Adds a site event, such as a deploy or content change, to the site's timeline. |
+| `import_crawl_stats` | Uploads a Search Console Crawl Stats export so Salience can compare it with your logs. |
+| `suppress_bot` | Updates your alert settings so a bot stops raising SEO error alerts, optionally for a set number of days. |
+| `unsuppress_bot` | Updates your alert settings to undo `suppress_bot`. |
+| `resolve_recommendation` | Updates a recommendation to mark it as resolved so it stops showing. |
+| `unresolve_recommendation` | Updates a resolved recommendation to reopen it. |
+| `create_segment` | Creates a saved segment (a named group of pages). |
+| `delete_segment` | Deletes a saved segment. |
+| `add_site_context` | Adds a note that something on the site is by design. Alerts it covers are still recorded, but no alert email, webhook or digest line is sent for them. |
+| `remove_site_context` | Deletes a site context entry. The note is not kept, and alerts it covered are delivered again. |
+| `start_crawl` | Starts a Salience crawl of your site. |
+| `cancel_crawl` | Cancels a running Salience crawl. |
+| `create_website` | Adds a website to your Salience account and returns its log connection details. |
+| `start_trial` | Starts the one 14-day trial of a paid plan for a Free organisation. Nothing is charged. |
+| `start_checkout` | Returns a Stripe Checkout link to pay for a paid plan or add a card during a trial. Card details are entered on Stripe's own page, never in the chat. The plan updates once payment completes. |
+
+In short, the server can create exports, reports, segments, site events and websites, update alerts, recommendations and alert settings, start and cancel crawls, delete saved segments and site context entries, start a trial, and start a payment through a Stripe Checkout link. It does not send emails or messages, publish content, or change who has access to your account.
+
 ## What you can ask
 
 - Which AI crawlers visited my site this week?
