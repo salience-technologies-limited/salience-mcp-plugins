@@ -20,19 +20,3 @@ Report:
 - anything that changed compared with the previous period, if the data shows it
 
 Say which period the figures cover. If a tool returns no data, say so and suggest checking that the site is sending logs, rather than guessing.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
