@@ -1,0 +1,48 @@
+{
+  "name": "salience-logs",
+  "displayName": "Salience Logs",
+  "version": "0.1.0",
+  "description": "Ask Claude which bots, AI crawlers and search engines visit your site, what they fetch and where they are refused, using your Salience server log data.",
+  "author": {
+    "name": "Salience Technologies Ltd",
+    "url": "https://salience.com"
+  },
+  "homepage": "https://salience.com/llms/mcp.md",
+  "license": "MIT",
+  "keywords": [
+    "salience",
+    "seo",
+    "ai crawlers",
+    "bots",
+    "log analysis",
+    "server logs"
+  ],
+  "documentationUrl": "https://salience.com/llms/mcp.md",
+  "supportUrl": "https://salience.com/contact/",
+  "privacyPolicyUrl": "https://salience.com/privacy/",
+  "termsOfServiceUrl": "https://salience.com/terms/"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
