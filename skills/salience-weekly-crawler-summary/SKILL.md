@@ -22,7 +22,9 @@ Write the summary in this order:
 - alerts worth attention
 - one or two suggested next checks, based only on what the data shows
 
-State the dates covered. Keep number
+State the dates covered. Keep numbers exactly as returned.
+
+
 
 
 
