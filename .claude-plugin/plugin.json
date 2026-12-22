@@ -1,8 +1,7 @@
 {
   "name": "salience-logs",
   "displayName": "Salience Logs",
-  "icon": ".claude-plugin/icon.png",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ask Claude which bots, AI crawlers and search engines visit your site, what they fetch and where they are refused, using your Salience server log data. Most tools only read your data. If you allow changes when you sign in, tools can also create exports, reports and websites, update alerts, delete saved segments, start or cancel crawls, and start a payment through a Stripe checkout link.",
   "author": {
     "name": "Salience Technologies Ltd",
@@ -23,3 +22,27 @@
   "privacyPolicyUrl": "https://salience.com/privacy/",
   "termsOfServiceUrl": "https://salience.com/terms/"
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
